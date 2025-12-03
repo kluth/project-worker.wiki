@@ -4,12 +4,12 @@ The Gemini Project Worker supports multiple external project management tools. S
 
 ## Supported Providers
 
-*   [**GitHub**](./github.md) - Connect to GitHub Issues.
-*   [**Jira**](./jira.md) - Connect to Jira Cloud projects.
-*   [**Trello**](./trello.md) - Manage Trello Boards.
-*   [**Asana**](./asana.md) - Sync with Asana Projects.
-*   [**Monday.com**](./monday.md) - Integrate with Monday.com Boards.
-*   [**Azure DevOps**](./azure.md) - Work with Azure Boards.
+*   [**GitHub**](./github) - Connect to GitHub Issues.
+*   [**Jira**](./jira) - Connect to Jira Cloud projects.
+*   [**Trello**](./trello) - Manage Trello Boards.
+*   [**Asana**](./asana) - Sync with Asana Projects.
+*   [**Monday.com**](./monday) - Integrate with Monday.com Boards.
+*   [**Azure DevOps**](./azure) - Work with Azure Boards.
 
 ## General Configuration Command
 
