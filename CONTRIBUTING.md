@@ -30,7 +30,7 @@ We use `vitest` for testing.
 1.  Create the tool logic in `src/tools/myTool.ts`.
 2.  Register it in `src/index.ts`.
 3.  Add a test file in `tests/tools/myTool.test.ts`.
-4.  Update `docs/TOOLS.md`.
+4.  Update `TOOLS.md`.
 
 ## Adding a Provider
 
