@@ -30,7 +30,7 @@ Having trouble with Project Worker? Here are solutions to common problems.
 **Symptom:** Creating a task fails because of missing fields.
 **Solution:**
 *   Some setups (especially Jira) have required custom fields.
-*   Currently, Project Worker supports standard fields. You may need to relax the requirements in your Jira project settings or use the `customFields` parameter if available in the specific tool implementation (check `TOOLS.md`).
+    Currently, Project Worker supports standard fields. You may need to relax the requirements in your Jira project settings or use the `customFields` parameter if available in the specific tool implementation (check `TOOLS`).
 
 ## Developer Tools
 
