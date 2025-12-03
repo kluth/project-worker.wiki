@@ -11,13 +11,14 @@ Before you begin, ensure you have the following installed:
 
 ## 2. Installation
 
-If you are reading this, you likely already have the extension downloaded. If not:
+Install the Project Worker extension using the Gemini CLI:
 
 ```bash
-git clone https://github.com/kluth/project-worker.git
-cd project-worker
-npm install
-npm run build
+gemini extensions install project-worker
+```
+If you're developing the extension locally, you can link it instead:
+```bash
+gemini extensions link /path/to/your/project-worker/directory
 ```
 
 ## 3. Configuration (The Most Important Step!)
