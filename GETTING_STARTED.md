@@ -11,13 +11,25 @@ Before you begin, ensure you have the following installed:
 
 ## 2. Installation
 
-To use the Project Worker extension, you need to tell the Gemini CLI where to find it. Since it's a local extension, you'll link it directly.
+To use the Project Worker extension, you need to install it from its Git repository.
 
 ```bash
-gemini extensions link /home/matthias/projects/project-worker
+gemini extensions install https://github.com/kluth/project-worker.git
 ```
 
-Replace `/home/matthias/projects/project-worker` with the actual absolute path to your `project-worker` directory if it's different.
+This command will install the extension from the `main` branch of the `project-worker` repository. If you want to install a specific version, branch, or tag, you can use the `--ref` argument:
+
+```bash
+gemini extensions install https://github.com/kluth/project-worker.git --ref=stable
+```
+
+For development purposes, if you have cloned the `project-worker` repository locally, you can link it directly:
+
+```bash
+gemini extensions link /path/to/your/project-worker
+```
+
+Replace `/path/to/your/project-worker` with the actual absolute path to your local `project-worker` directory.
 
 ## 3. Configuration (The Most Important Step!)
 
